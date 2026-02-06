@@ -1,0 +1,140 @@
+{
+    "admin": {
+        "endpoint": "POST http://localhost:8080/api/admin/register",
+        "body": {
+            "name": "Menuwan Kalhara",
+            "email": "menuwankalhara3@gmail.com",
+            "password": "admin123",
+            "bio": "I'm a passionate web developer focused on building clean, responsive and creative websites. I love turning ideas into real digital products and helping businesses grow online.",
+            "skills": "React, Node.js, MERN Stack, Java, Spring Boot, MySQL, MongoDB, UI/UX Design",
+            "linkedin": "mcode2002",
+            "github": "mcode2002",
+            "whatsapp": "0743179688",
+            "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop"
+        }
+    },
+    "sampleProjects": [
+        {
+            "endpoint": "POST http://localhost:8080/api/projects",
+            "body": {
+                "title": "E-Commerce Platform",
+                "description": "Full-featured online shopping platform with cart, payment integration, and admin dashboard",
+                "problem": "Local businesses needed an online presence to reach more customers during pandemic",
+                "solution": "Built a complete e-commerce solution with inventory management and secure payments",
+                "techStack": "React, Node.js, MongoDB, Stripe, JWT",
+                "liveDemo": "https://example.com/demo",
+                "githubLink": "https://github.com/mcode2002/ecommerce",
+                "imageUrl": "https://images.unsplash.com/photo-1557821552-17105176677c?w=400&h=300&fit=crop",
+                "featured": true
+            }
+        },
+        {
+            "endpoint": "POST http://localhost:8080/api/projects",
+            "body": {
+                "title": "School Management System",
+                "description": "Complete system for managing students, teachers, attendance, and grades",
+                "problem": "Schools were managing everything manually with papers",
+                "solution": "Digital platform with role-based access for admins, teachers, and students",
+                "techStack": "Java, Spring Boot, MySQL, React, Material-UI",
+                "liveDemo": "",
+                "githubLink": "https://github.com/mcode2002/school-system",
+                "imageUrl": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&h=300&fit=crop",
+                "featured": true
+            }
+        },
+        {
+            "endpoint": "POST http://localhost:8080/api/projects",
+            "body": {
+                "title": "Task Management App",
+                "description": "Modern todo and project management application with team collaboration",
+                "problem": "Teams needed a simple way to track tasks and deadlines",
+                "solution": "Clean interface with drag-drop, notifications, and progress tracking",
+                "techStack": "React, Redux, Node.js, Express, MongoDB",
+                "liveDemo": "https://example.com/tasks",
+                "githubLink": "https://github.com/mcode2002/task-manager",
+                "imageUrl": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=400&h=300&fit=crop",
+                "featured": false
+            }
+        }
+    ],
+    "sampleServices": [
+        {
+            "endpoint": "POST http://localhost:8080/api/services",
+            "body": {
+                "title": "Website Development",
+                "description": "Custom websites built with modern technologies. Responsive, fast, and SEO-friendly designs that work perfectly on all devices.",
+                "icon": "🌍",
+                "active": true
+            }
+        },
+        {
+            "endpoint": "POST http://localhost:8080/api/services",
+            "body": {
+                "title": "Admin Panels",
+                "description": "Easy-to-use admin dashboards for content management. Full CRUD operations with beautiful interfaces and secure authentication.",
+                "icon": "🧩",
+                "active": true
+            }
+        },
+        {
+            "endpoint": "POST http://localhost:8080/api/services",
+            "body": {
+                "title": "E-commerce Solutions",
+                "description": "Full-featured online stores with payment integration, inventory management, and order tracking systems.",
+                "icon": "🛒",
+                "active": true
+            }
+        },
+        {
+            "endpoint": "POST http://localhost:8080/api/services",
+            "body": {
+                "title": "Student Project Support",
+                "description": "Academic projects and assignments support. Help with university projects, final year projects, and coursework.",
+                "icon": "🎓",
+                "active": true
+            }
+        }
+    ],
+    "sampleTestimonials": [
+        {
+            "endpoint": "POST http://localhost:8080/api/testimonials",
+            "body": {
+                "clientName": "Rajitha Perera",
+                "clientRole": "Business Owner",
+                "feedback": "Menuwan created an amazing website for my restaurant. Orders increased by 40% in the first month. Very professional and responsive!",
+                "avatarUrl": "",
+                "rating": 5,
+                "active": true
+            }
+        },
+        {
+            "endpoint": "POST http://localhost:8080/api/testimonials",
+            "body": {
+                "clientName": "Amaya Silva",
+                "clientRole": "Marketing Manager",
+                "feedback": "Excellent work on our company's admin panel. Clean design, easy to use, and delivered on time. Highly recommended!",
+                "avatarUrl": "",
+                "rating": 5,
+                "active": true
+            }
+        },
+        {
+            "endpoint": "POST http://localhost:8080/api/testimonials",
+            "body": {
+                "clientName": "Nuwan Fernando",
+                "clientRole": "University Student",
+                "feedback": "Helped me with my final year project. Great communication, fast delivery, and excellent code quality. Thank you!",
+                "avatarUrl": "",
+                "rating": 5,
+                "active": true
+            }
+        }
+    ],
+    "instructions": {
+        "step1": "First, register admin account (admin endpoint)",
+        "step2": "Then add sample projects, services, and testimonials",
+        "step3": "Use Postman or curl to send these requests",
+        "step4": "Or add them manually through the admin panel",
+        "note": "Update the data with your real information"
+    }
+}
